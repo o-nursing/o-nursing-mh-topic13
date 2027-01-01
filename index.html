@@ -410,7 +410,17 @@ document.addEventListener('DOMContentLoaded',function(){
     b.classList.add('on'); document.getElementById('tq-custom').value=''; });});
 });
 </script>
-</head>
+<style>
+#flashcard .fc-front{padding:0;display:flex;justify-content:flex-start;align-items:stretch;text-align:left;background:#fff;border-radius:15px;overflow:auto}
+#flashcard #fc-qnum{margin:0;background:#682039;color:white;border-bottom:4px solid #c5a05c;direction:rtl;font:bold 17px Tahoma;padding:19px;text-align:right}
+#flashcard #fc-qtitle{font:bold 24px/1.45 Georgia;color:#292339;padding:32px 24px 10px;overflow-wrap:anywhere}
+#flashcard .tap-hint{align-self:flex-start;margin:14px 20px;background:#77253e;color:#fff;border:none;font:16px Tahoma;border-radius:9px;padding:12px 17px;cursor:pointer}
+#flashcard #fc-src{order:4;margin:8px 18px 18px;text-align:right}
+#flashcard .ans-box p,.written p{font:17px/1.65 Arial;white-space:pre-line}
+#flashcard .ans-box p[dir=rtl]{border-top:1px solid #d7b772;padding-top:10px;text-align:right}
+.written{margin:12px auto;padding:14px;background:#fffaf4;border:1px solid #dbc7ab;border-radius:12px;color:#422e36;max-width:960px}
+.written summary{cursor:pointer;color:#76213b;font:bold 16px/1.6 Arial}.written details{padding:12px;border-top:1px solid #dccca9}.written p{color:#302d34}
+</style></head>
 <body>
 
 <div class="bg-pulse">
@@ -452,7 +462,7 @@ document.addEventListener('DOMContentLoaded',function(){
   <!-- =============== HOME =============== -->
   <section id="screen-home" class="screen active">
     <div class="wrap">
-      <div id="home" class="home-layout">
+      <details class="written"><summary>إجابات المقالي في المذكرة ‌ · ‌ ص 102 ‌ · ‌ س١٣ وس١٤</summary><details dir="ltr"><summary>13. List the four types of Bipolar Disorders.</summary><p>The four headings used in the lecture are bipolar I, bipolar II, rapid cycling and cyclothymia.</p><small>Memo pp. 97</small></details><details dir="ltr"><summary>14. List the risk factors for Bipolar Disorder.</summary><p>First-degree family history, life events such as childhood abuse or loss, sleep problems, early adulthood, sex-related differences in prevalence and severe physical illness.</p><small>Memo pp. 99</small></details></details><div id="home" class="home-layout">
       <aside class="tq-side" id="tq-side">
         <span class="sel-count" id="sel-count">4 أقسام محددة</span>
         <div class="tq-group"><div class="tq-label">نوع الاختبار</div>
@@ -638,10 +648,7 @@ document.addEventListener('DOMContentLoaded',function(){
             <div class="qnum" id="fc-qnum">Q1</div>
             <div class="qtitle" id="fc-qtitle">Question</div>
             <div class="fc-src" id="fc-src"></div>
-            <div class="tap-hint">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M4 10a8 8 0 0114-5M20 14a8 8 0 01-14 5"/></svg>
-              دوس على الكارت عشان تشوف الإجابة
-            </div>
+            <button type="button" class="tap-hint">اعرض الإجابة</button>
           </div>
           <div class="fc-face fc-back" id="fc-answer"></div>
         </div>
@@ -832,9 +839,9 @@ const QUESTIONS = [
    "Mood swings that are not severe."
   ],
   "correct": 0,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "النوع التاني: أكتر من نوبة اكتئاب شديد مع هوس خفيف بس.",
-  "src": "Transferred from the memo — Topic 13 question page (Q9)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.97 | PDF p.98",
+  "explain": "Having more than one episode of severe Depression, but only mild manic episodes – these are called hypo Mania. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-MCQ-Q10",
@@ -848,9 +855,9 @@ const QUESTIONS = [
    "Depression lasting more than a year."
   ],
   "correct": 0,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "التأرجح السريع: أكتر من أربع تقلبات مزاج في 12 شهر.",
-  "src": "Transferred from the memo — Topic 13 question page (Q10)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.97 | PDF p.98",
+  "explain": "Having more than four mood swings in a 12 month period. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-MCQ-Q11",
@@ -864,9 +871,9 @@ const QUESTIONS = [
    "All people with Bipolar Disorder."
   ],
   "correct": 1,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "بيصيب حوالي واحد من كل عشرة عندهم اضطراب ثنائي القطب.",
-  "src": "Transferred from the memo — Topic 13 question page (Q11)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.97 | PDF p.98",
+  "explain": "This affects around 1 in 10 people with Bipolar Disorder, and can happen with both types I and II. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-MCQ-Q12",
@@ -880,9 +887,9 @@ const QUESTIONS = [
    "More than four mood swings in a year."
   ],
   "correct": 0,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "السيكلوثيميا تقلبات أخف من ثنائي القطب الكامل لكن ممكن تطول.",
-  "src": "Transferred from the memo — Topic 13 question page (Q12)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.97 | PDF p.98",
+  "explain": "The mood swings are not as severe as those in full Bipolar Disorder, but can be longer. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-MCQ-Q13",
@@ -896,9 +903,9 @@ const QUESTIONS = [
    "Without any symptoms."
   ],
   "correct": 1,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "أغلب الوقت مكتئبين أكتر من مهووسين.",
-  "src": "Transferred from the memo — Topic 13 question page (Q13)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.98 | PDF p.99",
+  "explain": "Most people who have Bipolar Disorder spend the majority of their time depressed rather than manic. (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-MCQ-Q15",
@@ -912,29 +919,29 @@ const QUESTIONS = [
    "Replaces psychological interventions."
   ],
   "correct": 1,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "الدواء بيقلل الشدة ويثبت المزاج ويمنع الانتكاسة.",
-  "src": "Transferred from the memo — Topic 13 question page (Q15)"
+  "hint": "Identify the concept being tested and compare each option with its definition. Memo p.99 | PDF p.100",
+  "explain": "The first line of treatment is medication that 1- reduces the severity of the symptoms, 2- stabilizes mood fluctuations and 3- prevents relapse. (Memo p.99 | PDF p.100)",
+  "src": "Memo p.99 | PDF p.100"
  },
  {
   "id": "T13-TF-Q19",
   "level": "hard",
   "type": "tf",
-  "q": "Cyclothymia can develop into full Bipolar disorder. a) True b) False",
+  "q": "Cyclothymia can develop into full Bipolar disorder.",
   "correct": true,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
-  "explain": "صح — السيكلوثيميا ممكن تتطور لثنائي قطب كامل.",
-  "src": "Transferred from the memo — Topic 13 question page (Q19)"
+  "hint": "Compare the statement with the definition. Check the subject and any words that make it absolute. Memo p.98 | PDF p.99",
+  "explain": "This can develop into full Bipolar disorder. (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-TF-Q20",
   "level": "med",
   "type": "tf",
-  "q": "Physical restraint should be the first option when managing a patient with elevated mood. a) True b) False",
+  "q": "Physical restraint should be the first option when managing a patient with elevated mood.",
   "correct": false,
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Compare the statement with the definition. Check the subject and any words that make it absolute. Memo pp.97-101 | Topic 13",
   "explain": "غلط — التقييد الجسدي آخر خيار، وتهدئة التصعيد دايمًا أفضل.",
-  "src": "Transferred from the memo — Topic 13 question page (Q20)"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "L-T13-WRITTEN-Q22",
@@ -942,9 +949,9 @@ const QUESTIONS = [
   "type": "written",
   "q": "List the symptoms a person having a manic episode may have.",
   "model": "Feel very “up,” “high,” or elated — Have a lot of energy — Have increased activity levels — Feel “jumpy” or “wired” — Have trouble sleeping — Become more active than usual — Talk really fast about a lot of different things — Be agitated, irritable, or “touchy” — Feel like their thoughts are going very fast — Think they can do a lot of things at once — Do risky things, like spend a lot of money or have reckless sex.",
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Start with the main headings, then recall one example for each. Memo pp.97-101 | Topic 13",
   "explain": "Feel very “up,” “high,” or elated — Have a lot of energy — Have increased activity levels — Feel “jumpy” or “wired” — Have trouble sleeping — Become more active than usual — Talk really fast about a lot of different things — Be agitated, irritable, or “touchy” — Feel like their thoughts are going very fast — Think they can do a lot of things at once — Do risky things, like spend a lot of money or have reckless sex.",
-  "src": "Transferred from the memo — Topic 13 question page (Q22)"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "L-T13-WRITTEN-Q23",
@@ -952,9 +959,9 @@ const QUESTIONS = [
   "type": "written",
   "q": "List the symptoms a person having a depressive episode may have.",
   "model": "Feel very sad, down, empty, or hopeless — Have very little energy — Have decreased activity levels — Have trouble sleeping (too little or too much) — Feel like they can’t enjoy anything — Feel worried and empty — Have trouble concentrating — Forget things a lot — Eat too much or too little — Feel tired or “slowed down” — Think about death or suicide.",
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Start with the main headings, then recall one example for each. Memo pp.97-101 | Topic 13",
   "explain": "Feel very sad, down, empty, or hopeless — Have very little energy — Have decreased activity levels — Have trouble sleeping (too little or too much) — Feel like they can’t enjoy anything — Feel worried and empty — Have trouble concentrating — Forget things a lot — Eat too much or too little — Feel tired or “slowed down” — Think about death or suicide.",
-  "src": "Transferred from the memo — Topic 13 question page (Q23)"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "L-T13-WRITTEN-Q25",
@@ -962,9 +969,9 @@ const QUESTIONS = [
   "type": "written",
   "q": "List the psychological interventions for Bipolar Disorder.",
   "model": "Rapid access to support especially with severe symptoms — Managing risk to self and/or others particularly when mood is elevated — Low-stimulation environment — Ensure dietary and fluid needs are met — Physical restraint only as last option; de-escalation preferable — Collaborative therapeutic relationship — Psychoeducation including medication adherence — Signpost to self-help and support groups — Relapse work: early warning signs and self-monitoring — Coping strategy work.",
-  "hint": "Hint: this question is transferred from the topic question page in the memo — think about which section it tests before you choose.",
+  "hint": "Start with the main headings, then recall one example for each. Memo pp.97-101 | Topic 13",
   "explain": "Rapid access to support especially with severe symptoms — Managing risk to self and/or others particularly when mood is elevated — Low-stimulation environment — Ensure dietary and fluid needs are met — Physical restraint only as last option; de-escalation preferable — Collaborative therapeutic relationship — Psychoeducation including medication adherence — Signpost to self-help and support groups — Relapse work: early warning signs and self-monitoring — Coping strategy work.",
-  "src": "Transferred from the memo — Topic 13 question page (Q25)"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-01",
@@ -980,7 +987,7 @@ const QUESTIONS = [
   "correct": 0,
   "hint": "Hint: review Topic 13 question page (Q2) and lithium trap note in the memo — the answer is stated there.",
   "explain": "إجابة الكتاب (سؤال رقم 2): الرعشة الدقيقة أثر مبكر لليثيوم بيخف عادة خلال أسابيع. ⚠ تنبيه المذكرة: الرعشة لوحدها ما تنفيش السمّية؛ أي اشتباه يحتاج تقييمًا عاجلًا.\n⚠ فخ: الرعشة الدقيقة في أول أيام الليثيوم ممكن تكون أثراً مبكراً (سؤال الكتاب رقم 2)، لكنها لوحدها ما تنفيش السمّية. وأسئلة الليثيوم — علامات السمّية والعلاج والحفاظ على مستوى ثابت — متكررة في امتحانات الدبلوم 2019، 2020، 2021، 2023 في بنك الأسئلة. تنبيه أمان: الرعشة لوحدها ما تنفيش السمّية؛ أي اشتباه يحتاج تقييمًا عاجلًا. (مرجع: FDA DailyMed — dailymed.nlm.nih.gov)",
-  "src": "p.129-130 — Topic 13 question page (Q2) and lithium trap note"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-02",
@@ -995,8 +1002,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 1. Definitions in the memo — the answer is stated there.",
-  "explain": "اضطراب مزاج.",
-  "src": "p.124 — 1. Definitions"
+  "explain": "Bipolar disorder is a type of mood disorder. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-03",
@@ -1011,8 +1018,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 1. Definitions in the memo — the answer is stated there.",
-  "explain": "بيبدأ عادة في نص المراهقة أو بداية الشباب.",
-  "src": "p.124 — 1. Definitions"
+  "explain": "It usually develops in a person’s mid-teens or early adult years but can affect people of all ages. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-04",
@@ -1027,8 +1034,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 1. Definitions in the memo — the answer is stated there.",
-  "explain": "ممكن يصيب الناس في أي سن.",
-  "src": "p.124 — 1. Definitions"
+  "explain": "It usually develops in a person’s mid-teens or early adult years but can affect people of all ages. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-05",
@@ -1043,8 +1050,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 1. Definitions in the memo — the answer is stated there.",
-  "explain": "الاسم القديم: الهوس والاكتئاب.",
-  "src": "p.124 — 1. Definitions"
+  "explain": "Bipolar Disorder, formerly called Manic-Depression, by moods that swing between two opposite poles: (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-06",
@@ -1060,7 +1067,7 @@ const QUESTIONS = [
   "correct": 1,
   "hint": "Hint: review 1. Definitions in the memo — the answer is stated there.",
   "explain": "بين فترات هوس ونوبات اكتئاب.",
-  "src": "p.124 — 1. Definitions"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-07",
@@ -1075,8 +1082,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 1. Definitions in the memo — the answer is stated there.",
-  "explain": "نشوة مبالغ فيها أو عصبية أو الاتنين.",
-  "src": "p.124 — 1. Definitions"
+  "explain": "Periods of Mania with exaggerated euphoria, irritability, or both. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-08",
@@ -1092,7 +1099,7 @@ const QUESTIONS = [
   "correct": 3,
   "hint": "Hint: review 2. Types (Bipolar I) in the memo — the answer is stated there.",
   "explain": "نوبة هوس أو مختلطة واحدة على الأقل.",
-  "src": "p.124 — 2. Types (Bipolar I)"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-09",
@@ -1107,8 +1114,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 2. Types (Bipolar I) in the memo — the answer is stated there.",
-  "explain": "أعراض هوس واكتئاب مع بعض في نفس الوقت.",
-  "src": "p.124 — 2. Types (Bipolar I)"
+  "explain": "Sometimes a patient may have an episode in which both symptoms of Mania and Depression are present at the same time. This is called a “mixed state”. (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-GEN-10",
@@ -1123,8 +1130,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 2. Types (Bipolar I) in the memo — the answer is stated there.",
-  "explain": "نوبات الاكتئاب في الكتاب 7 أيام على الأقل.",
-  "src": "p.124 — 2. Types (Bipolar I)"
+  "explain": "Depression occurring simultaneously), and one or more depressive episodes that last for at least 7 days. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-11",
@@ -1139,8 +1146,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 2. Types (Bipolar II) in the memo — the answer is stated there.",
-  "explain": "اكتئاب شديد متكرر وهوس خفيف بس.",
-  "src": "p.124 — 2. Types (Bipolar II)"
+  "explain": "Having more than one episode of severe Depression, but only mild manic episodes – these are called hypo Mania. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-12",
@@ -1155,8 +1162,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 2. Types (Rapid cycling) in the memo — the answer is stated there.",
-  "explain": "ممكن مع النوع الأول والتاني.",
-  "src": "p.124 — 2. Types (Rapid cycling)"
+  "explain": "This affects around 1 in 10 people with Bipolar Disorder, and can happen with both types I and II. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-13",
@@ -1171,8 +1178,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 2. Types (Cyclothymia) in the memo — the answer is stated there.",
-  "explain": "أخف من الكامل لكن ممكن تطول.",
-  "src": "p.124 — 2. Types (Cyclothymia)"
+  "explain": "The mood swings are not as severe as those in full Bipolar Disorder, but can be longer. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-14",
@@ -1187,8 +1194,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 3. Clinical Manifestation in the memo — the answer is stated there.",
-  "explain": "بين الهوس والاكتئاب.",
-  "src": "p.125 — 3. Clinical Manifestation"
+  "explain": "Sometimes a patient may have an episode in which both symptoms of Mania and Depression are present at the same time. This is called a “mixed state”. (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-GEN-15",
@@ -1203,8 +1210,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 3. Clinical Manifestation in the memo — the answer is stated there.",
-  "explain": "أعراض القطبين مع بعض.",
-  "src": "p.125 — 3. Clinical Manifestation"
+  "explain": "Sometimes a patient may have an episode in which both symptoms of Mania and Depression are present at the same time. This is called a “mixed state”. (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-GEN-16",
@@ -1219,8 +1226,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 3. Clinical Manifestation in the memo — the answer is stated there.",
-  "explain": "أغلب الوقت مكتئبين.",
-  "src": "p.125 — 3. Clinical Manifestation"
+  "explain": "Most people who have Bipolar Disorder spend the majority of their time depressed rather than manic. (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-GEN-17",
@@ -1235,8 +1242,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 3. Clinical Manifestation (Manic episode) in the memo — the answer is stated there.",
-  "explain": "كلام سريع عن حاجات كتير من أعراض الهوس.",
-  "src": "p.125 — 3. Clinical Manifestation (Manic episode)"
+  "explain": "People having a manic episode may: (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-GEN-18",
@@ -1251,8 +1258,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 3. Clinical Manifestation (Manic episode) in the memo — the answer is stated there.",
-  "explain": "تصرفات خطرة زي صرف فلوس كتير.",
-  "src": "p.125 — 3. Clinical Manifestation (Manic episode)"
+  "explain": "People having a manic episode may: (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-GEN-19",
@@ -1267,8 +1274,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 3. Clinical Manifestation (Depressive episode) in the memo — the answer is stated there.",
-  "explain": "عدم القدرة على الاستمتاع من أعراض الاكتئاب.",
-  "src": "p.125 — 3. Clinical Manifestation (Depressive episode)"
+  "explain": "People having a depressive episode may: (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-GEN-20",
@@ -1283,8 +1290,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 3. Clinical Manifestation (Depressive episode) in the memo — the answer is stated there.",
-  "explain": "أفكار الموت أو الانتحار من أعراض الاكتئاب.",
-  "src": "p.125 — 3. Clinical Manifestation (Depressive episode)"
+  "explain": "People having a depressive episode may: (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-GEN-21",
@@ -1299,8 +1306,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 4. Risk Factors in the memo — the answer is stated there.",
-  "explain": "وجوده عند أقارب الدرجة الأولى.",
-  "src": "p.126 — 4. Risk Factors"
+  "explain": "Presence amongst first-degree relatives (Memo p.99 | PDF p.100)",
+  "src": "Memo p.99 | PDF p.100"
  },
  {
   "id": "T13-GEN-22",
@@ -1315,8 +1322,8 @@ const QUESTIONS = [
   ],
   "correct": 1,
   "hint": "Hint: review 4. Risk Factors in the memo — the answer is stated there.",
-  "explain": "إساءة في الطفولة وفقدان.",
-  "src": "p.126 — 4. Risk Factors"
+  "explain": "Life events such as childhood abuse and loss (Memo p.99 | PDF p.100)",
+  "src": "Memo p.99 | PDF p.100"
  },
  {
   "id": "T13-GEN-23",
@@ -1331,8 +1338,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 4. Risk Factors in the memo — the answer is stated there.",
-  "explain": "النوع التاني أشيع عند الستات.",
-  "src": "p.126 — 4. Risk Factors"
+  "explain": "Gender – Bipolar II more prevalent in women (Memo p.99 | PDF p.100)",
+  "src": "Memo p.99 | PDF p.100"
  },
  {
   "id": "T13-GEN-24",
@@ -1347,8 +1354,8 @@ const QUESTIONS = [
   ],
   "correct": 3,
   "hint": "Hint: review 4. Risk Factors in the memo — the answer is stated there.",
-  "explain": "المثال في المذكرة: السكتة الدماغية.",
-  "src": "p.126 — 4. Risk Factors"
+  "explain": "Severe physical illness – stroke (Memo p.99 | PDF p.100)",
+  "src": "Memo p.99 | PDF p.100"
  },
  {
   "id": "T13-GEN-25",
@@ -1363,8 +1370,8 @@ const QUESTIONS = [
   ],
   "correct": 0,
   "hint": "Hint: review 5. Management in the memo — the answer is stated there.",
-  "explain": "بيقلل الشدة ويثبت المزاج ويمنع الانتكاسة.",
-  "src": "p.126 — 5. Management"
+  "explain": "The first line of treatment is medication that 1- reduces the severity of the symptoms, 2- stabilizes mood fluctuations and 3- prevents relapse. (Memo p.99 | PDF p.100)",
+  "src": "Memo p.99 | PDF p.100"
  },
  {
   "id": "T13-GEN-26",
@@ -1380,7 +1387,7 @@ const QUESTIONS = [
   "correct": 1,
   "hint": "Hint: review 5. Management in the memo — the answer is stated there.",
   "explain": "علاج معرفي سلوكي وأسري وتثقيف نفسي وبين الأشخاص.",
-  "src": "p.126 — 5. Management"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-27",
@@ -1395,8 +1402,8 @@ const QUESTIONS = [
   ],
   "correct": 2,
   "hint": "Hint: review 5. Management in the memo — the answer is stated there.",
-  "explain": "الصدمات في الهوس أو الاكتئاب الشديد.",
-  "src": "p.126 — 5. Management"
+  "explain": "ECT in severe Mania or Depression (Memo p.99 | PDF p.100)",
+  "src": "Memo p.99 | PDF p.100"
  },
  {
   "id": "T13-GEN-28",
@@ -1405,8 +1412,8 @@ const QUESTIONS = [
   "q": "Bipolar disorder is a type of mood disorder.",
   "correct": true,
   "hint": "Hint: review 1. Definitions in the memo — the answer is stated there.",
-  "explain": "صح — اضطراب مزاج.",
-  "src": "p.124 — 1. Definitions"
+  "explain": "Bipolar disorder is a type of mood disorder. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-29",
@@ -1416,7 +1423,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 1. Definitions in the memo — the answer is stated there.",
   "explain": "غلط — بيبدأ غالبًا في المراهقة أو الشباب لكن ممكن أي سن.",
-  "src": "p.124 — 1. Definitions"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-30",
@@ -1426,7 +1433,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 2. Types (Bipolar II) in the memo — the answer is stated there.",
   "explain": "غلط — هوس خفيف بس (Hypomania).",
-  "src": "p.124 — 2. Types (Bipolar II)"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-31",
@@ -1435,8 +1442,8 @@ const QUESTIONS = [
   "q": "Rapid cycling means more than four mood swings in a 12 month period.",
   "correct": true,
   "hint": "Hint: review 2. Types (Rapid cycling) in the memo — the answer is stated there.",
-  "explain": "صح — أكتر من أربع تقلبات في السنة.",
-  "src": "p.124 — 2. Types (Rapid cycling)"
+  "explain": "Having more than four mood swings in a 12 month period. (Memo p.97 | PDF p.98)",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-GEN-32",
@@ -1445,8 +1452,8 @@ const QUESTIONS = [
   "q": "Cyclothymia can develop into full Bipolar disorder.",
   "correct": true,
   "hint": "Hint: review 2. Types (Cyclothymia) in the memo — the answer is stated there.",
-  "explain": "صح — ممكن تتطور لثنائي قطب كامل.",
-  "src": "p.125 — 2. Types (Cyclothymia)"
+  "explain": "This can develop into full Bipolar disorder. (Memo p.98 | PDF p.99)",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-GEN-33",
@@ -1456,7 +1463,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 3. Clinical Manifestation in the memo — the answer is stated there.",
   "explain": "غلط — أغلب الوقت مكتئبين.",
-  "src": "p.125 — 3. Clinical Manifestation"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-34",
@@ -1466,7 +1473,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Hint: review 4. Risk Factors in the memo — the answer is stated there.",
   "explain": "صح — مشاكل النوم عامل خطر.",
-  "src": "p.126 — 4. Risk Factors"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-35",
@@ -1476,7 +1483,7 @@ const QUESTIONS = [
   "correct": false,
   "hint": "Hint: review 6. Psychological Interventions in the memo — the answer is stated there.",
   "explain": "غلط — آخر خيار، والتهدئة أفضل دايمًا.",
-  "src": "p.127 — 6. Psychological Interventions"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-36",
@@ -1486,7 +1493,7 @@ const QUESTIONS = [
   "correct": true,
   "hint": "Hint: review 6. Psychological Interventions in the memo — the answer is stated there.",
   "explain": "صح — بيئة قليلة التحفيز.",
-  "src": "p.126 — 6. Psychological Interventions"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-GEN-37",
@@ -1495,8 +1502,8 @@ const QUESTIONS = [
   "q": "Relapse work includes early warning signs and self-monitoring of symptoms.",
   "correct": true,
   "hint": "Hint: review 6. Psychological Interventions in the memo — the answer is stated there.",
-  "explain": "صح — علامات تحذير مبكرة ومراقبة ذاتية.",
-  "src": "p.127 — 6. Psychological Interventions"
+  "explain": "Relapse work – early warning signs and self-monitoring of symptoms. (Memo p.100 | PDF p.101)",
+  "src": "Memo p.100 | PDF p.101"
  },
  {
   "id": "L-T13-GEN-38",
@@ -1506,7 +1513,7 @@ const QUESTIONS = [
   "model": "Bipolar I: at least one manic or mixed episode, and one or more depressive episodes lasting at least 7 days (book). Bipolar II: more than one episode of severe Depression, but only mild manic episodes (hypomania). Rapid cycling: more than four mood swings in a 12 month period, around 1 in 10 people, with types I and II. Cyclothymia: mood swings not as severe as full Bipolar Disorder but can be longer; can develop into full Bipolar disorder.",
   "hint": "Hint: review 2. Types of Bipolar Disorders in the memo — the answer is stated there.",
   "explain": "Bipolar I: at least one manic or mixed episode, and one or more depressive episodes lasting at least 7 days (book). Bipolar II: more than one episode of severe Depression, but only mild manic episodes (hypomania). Rapid cycling: more than four mood swings in a 12 month period, around 1 in 10 people, with types I and II. Cyclothymia: mood swings not as severe as full Bipolar Disorder but can be longer; can develop into full Bipolar disorder.",
-  "src": "p.124-125 — 2. Types of Bipolar Disorders"
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "L-T13-GEN-39",
@@ -1516,7 +1523,7 @@ const QUESTIONS = [
   "model": "Presence amongst first-degree relatives — Life events such as childhood abuse and loss — Sleep problems — Age: early twenties — Gender: Bipolar II more prevalent in women — Severe physical illness: stroke.",
   "hint": "Hint: review 4. Risk Factors in the memo — the answer is stated there.",
   "explain": "Presence amongst first-degree relatives — Life events such as childhood abuse and loss — Sleep problems — Age: early twenties — Gender: Bipolar II more prevalent in women — Severe physical illness: stroke.",
-  "src": "p.126 — 4. Risk Factors"
+  "src": "Memo pp.97-101 | Topic 13"
  }
 ];
 const AM_MCQ = [];
@@ -1524,122 +1531,122 @@ const AM_QA = [
  {
   "id": "T13-CARD-01",
   "q": "What is Bipolar Disorder?",
-  "a": "A type of mood disorder, formerly called Manic-Depression, with moods swinging between Mania and Depression. — اضطراب مزاج بين هوس واكتئاب.",
-  "src": "p.124 — 1. Definitions"
+  "a": "A type of mood disorder, formerly called Manic-Depression, with moods swinging between Mania and Depression.\nاضطراب مزاج بين هوس واكتئاب.",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-CARD-02",
   "q": "When does Bipolar Disorder usually develop?",
-  "a": "In a person's mid-teens or early adult years, but it can affect people of all ages. — نص المراهقة أو بداية الشباب.",
-  "src": "p.124 — 1. Definitions"
+  "a": "In a person's mid-teens or early adult years, but it can affect people of all ages.\nنص المراهقة أو بداية الشباب.",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-CARD-03",
   "q": "Bipolar I?",
-  "a": "At least one manic or mixed episode, and one or more depressive episodes lasting at least 7 days (book). — هوس كامل أو مختلط.",
-  "src": "p.124 — 2. Types (Bipolar I)"
+  "a": "At least one manic or mixed episode, and one or more depressive episodes lasting at least 7 days (book).\nهوس كامل أو مختلط.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-04",
   "q": "⚠ Note: Bipolar I criterion?",
-  "a": "The memo notes Bipolar I depends on a manic episode lasting at least seven days or requiring hospitalization, and a depressive episode is not a required condition; rapid cycling is four or more mood episodes in a year. Book content kept as written. — تنبيه المذكرة عن المعيار.",
-  "src": "p.124 — 2. Types (Bipolar I)"
+  "a": "The memo notes Bipolar I depends on a manic episode lasting at least seven days or requiring hospitalization, and a depressive episode is not a required condition; rapid cycling is four or more mood episodes in a year. Book content kept as written.\nتنبيه المذكرة عن المعيار.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-05",
   "q": "Bipolar II?",
-  "a": "More than one episode of severe Depression, but only mild manic episodes (hypomania). — اكتئاب شديد وهوس خفيف.",
-  "src": "p.124 — 2. Types (Bipolar II)"
+  "a": "More than one episode of severe Depression, but only mild manic episodes (hypomania).\nاكتئاب شديد وهوس خفيف.",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-CARD-06",
   "q": "Rapid cycling?",
-  "a": "More than four mood swings in a 12 month period; around 1 in 10 people; with types I and II. — أكتر من أربع تقلبات في السنة.",
-  "src": "p.124 — 2. Types (Rapid cycling)"
+  "a": "More than four mood swings in a 12 month period; around 1 in 10 people; with types I and II.\nأكتر من أربع تقلبات في السنة.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-07",
   "q": "Cyclothymia?",
-  "a": "Mood swings not as severe as full Bipolar Disorder but can be longer; can develop into full Bipolar disorder. — أخف لكن أطول.",
-  "src": "p.124-125 — 2. Types (Cyclothymia)"
+  "a": "Mood swings not as severe as full Bipolar Disorder but can be longer; can develop into full Bipolar disorder.\nأخف لكن أطول.",
+  "src": "Memo p.97 | PDF p.98"
  },
  {
   "id": "T13-CARD-08",
   "q": "Mixed state?",
-  "a": "Symptoms of Mania and Depression present at the same time. — أعراض القطبين مع بعض.",
-  "src": "p.125 — 3. Clinical Manifestation"
+  "a": "Symptoms of Mania and Depression present at the same time.\nأعراض القطبين مع بعض.",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-CARD-09",
   "q": "Where is most time spent?",
-  "a": "Most people spend the majority of their time depressed rather than manic. — أغلب الوقت اكتئاب.",
-  "src": "p.125 — 3. Clinical Manifestation"
+  "a": "Most people spend the majority of their time depressed rather than manic.\nأغلب الوقت اكتئاب.",
+  "src": "Memo p.98 | PDF p.99"
  },
  {
   "id": "T13-CARD-10",
   "q": "Manic episode symptoms?",
-  "a": "Elated, lots of energy, increased activity, jumpy/wired, trouble sleeping, fast talk, agitated/irritable, racing thoughts, risky things. — طاقة وكلام ونشاط زيادة.",
-  "src": "p.125 — 3. Clinical Manifestation (Manic episode)"
+  "a": "Elated, lots of energy, increased activity, jumpy/wired, trouble sleeping, fast talk, agitated/irritable, racing thoughts, risky things.\nطاقة وكلام ونشاط زيادة.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-11",
   "q": "Depressive episode symptoms?",
-  "a": "Sad/empty/hopeless, little energy, decreased activity, sleep too little/much, can't enjoy, worried, poor concentration, forgetful, appetite change, slowed down, thoughts of death/suicide. — طاقة وتركيز واستمتاع أقل.",
-  "src": "p.125 — 3. Clinical Manifestation (Depressive episode)"
+  "a": "Sad/empty/hopeless, little energy, decreased activity, sleep too little/much, can't enjoy, worried, poor concentration, forgetful, appetite change, slowed down, thoughts of death/suicide.\nطاقة وتركيز واستمتاع أقل.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-12",
   "q": "Risk factors?",
-  "a": "First-degree relatives; childhood abuse/loss; sleep problems; age early twenties; Bipolar II more in women; severe physical illness (stroke). — عوامل الخطر الستة.",
-  "src": "p.126 — 4. Risk Factors"
+  "a": "First-degree relatives; childhood abuse/loss; sleep problems; age early twenties; Bipolar II more in women; severe physical illness (stroke).\nعوامل الخطر الستة.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-13",
   "q": "First-line treatment?",
-  "a": "Medication that reduces severity, stabilizes mood fluctuations and prevents relapse. — دواء يقلل ويثبت ويمنع الانتكاسة.",
-  "src": "p.126 — 5. Management"
+  "a": "Medication that reduces severity, stabilizes mood fluctuations and prevents relapse.\nدواء يقلل ويثبت ويمنع الانتكاسة.",
+  "src": "Memo p.99 | PDF p.100"
  },
  {
   "id": "T13-CARD-14",
   "q": "Guideline recommendations?",
-  "a": "CBT, family-focused therapy, psychoeducation, interpersonal therapy, ECT in severe Mania or Depression. — توصيات الإرشادات.",
-  "src": "p.126 — 5. Management"
+  "a": "CBT, family-focused therapy, psychoeducation, interpersonal therapy, ECT in severe Mania or Depression.\nتوصيات الإرشادات.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-15",
   "q": "Psychological interventions?",
-  "a": "Rapid support access; risk management; low-stimulation environment; dietary/fluid needs; restraint last option; therapeutic relationship; psychoeducation/adherence; support groups; relapse work; coping strategies. — تدخلات نفسية تمريضية.",
-  "src": "p.126-127 — 6. Psychological Interventions"
+  "a": "Rapid support access; risk management; low-stimulation environment; dietary/fluid needs; restraint last option; therapeutic relationship; psychoeducation/adherence; support groups; relapse work; coping strategies.\nتدخلات نفسية تمريضية.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-16",
   "q": "⚠ Trap: Physical restraint?",
-  "a": "Only as a last option — de-escalation techniques are always preferable. — آخر خيار والتهدئة أفضل.",
-  "src": "p.127 — 6. Psychological Interventions"
+  "a": "Only as a last option — de-escalation techniques are always preferable.\nآخر خيار والتهدئة أفضل.",
+  "src": "Memo p.100 | PDF p.101"
  },
  {
   "id": "T13-CARD-17",
   "q": "⚠ Trap: Lithium fine tremor in first days?",
-  "a": "Book answer: fine motor tremors are an early effect that usually subsides in a few weeks — but tremor alone does not rule out toxicity; any suspicion needs urgent assessment. — أثر مبكر لكن ما ينفيش السمّية.",
-  "src": "p.129-130 — Question page (Q2) and lithium trap note"
+  "a": "Book answer: fine motor tremors are an early effect that usually subsides in a few weeks — but tremor alone does not rule out toxicity; any suspicion needs urgent assessment.\nأثر مبكر لكن ما ينفيش السمّية.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-18",
   "q": "Speech in acute mania?",
-  "a": "Flight of ideas (book question). — تطاير الأفكار.",
-  "src": "p.129 — Topic 13 question page (Q3)"
+  "a": "Flight of ideas (book question).\nتطاير الأفكار.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-19",
   "q": "Psychomotor agitation signs?",
-  "a": "Pacing, talking loudly and rapidly, elaborate hand gestures (book question). — مشي رايح جاي وكلام عالي سريع وإيماءات.",
-  "src": "p.129 — Topic 13 question page (Q1)"
+  "a": "Pacing, talking loudly and rapidly, elaborate hand gestures (book question).\nمشي رايح جاي وكلام عالي سريع وإيماءات.",
+  "src": "Memo pp.97-101 | Topic 13"
  },
  {
   "id": "T13-CARD-20",
   "q": "Summary: two poles?",
-  "a": "Mania: energy, talk and activity increased. Depression: energy, concentration and enjoyment decreased. — قطبا الهوس والاكتئاب.",
-  "src": "p.130 — Summary"
+  "a": "Mania: energy, talk and activity increased. Depression: energy, concentration and enjoyment decreased.\nقطبا الهوس والاكتئاب.",
+  "src": "Memo pp.97-101 | Topic 13"
  }
 ];
 
@@ -1714,7 +1721,7 @@ const ROUNDS_DATA = {"module":1,"groups":[]};
 const FC_SECTIONS = [
   {name:"Define / Short notes", cards: QUESTIONS.filter(q=>q.type==="written" && q.id[0]==="D").map(q=>({id:q.id, q:q.q, qHtml:esc(q.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة النموذجية</div><p style="white-space:pre-line;">'+esc(q.model)+'</p></div>', sec:"Define / Short notes", src:q.src, special:false}))},
   {name:"List / Enumerate", cards: QUESTIONS.filter(q=>q.type==="written" && q.id[0]==="L").map(q=>({id:q.id, q:q.q, qHtml:esc(q.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة النموذجية</div><p style="white-space:pre-line;">'+esc(q.model)+'</p></div>', sec:"List / Enumerate", src:q.src, special:false}))},
-  {name:"Flashcards", cards: AM_QA.map(item=>({id:item.id, q:item.q, qHtml:esc(item.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة</div><p style="white-space:pre-line;">'+esc(item.a)+'</p></div>', sec:"Flashcards", src:item.src, special:true}))},
+  {name:"Flashcards", cards: AM_QA.map(item=>({id:item.id, q:item.q, qHtml:esc(item.q), aHtml:'<div class="ans-box"><div class="ans-label">✅ الإجابة</div><p style="white-space:pre-line;">'+esc(item.a)+'</p>'+(item.badge?'<div dir=rtl style="color:#76213b;background:#faf1de;padding:8px;font-size:13px">'+esc(item.badge)+'</div>':'')+'</div>', sec:"Flashcards", src:item.src, special:true}))},
 ];;
 const allFcCards = [];
 FC_SECTIONS.forEach((sec, si) => sec.cards.forEach(c => allFcCards.push({...c, secIdx: si})));
@@ -1950,10 +1957,16 @@ function renderFcCard(){
   fcFlipped = false;
   $('flashcard').classList.remove('flipped');
   $('mark-row').classList.add('hidden');
-  $('fc-qnum').textContent = c.id.toUpperCase();
+  $('fc-qnum').textContent = 'الباب 13   •   ' + (fcIdx+1) + ' من ' + fcQueue.length;
   $('fc-qtitle').innerHTML = c.qHtml;
   $('fc-src').innerHTML = srcTag(c.src, c.special);
   $('fc-answer').innerHTML = c.aHtml;
+ const studyAnswer = $('fc-answer').querySelector('p');
+ if(c.special && studyAnswer && studyAnswer.textContent.includes('\n')){
+ const [english,...rest] = studyAnswer.textContent.split('\n');
+ studyAnswer.textContent=english;studyAnswer.dir='ltr';
+ const extra=document.createElement('p');extra.dir='rtl';extra.textContent=rest.join(' ');studyAnswer.after(extra);
+ }
   $('card-sec').textContent = c.sec;
   $('card-ext').classList.add('hidden');
   $('card-review').classList.toggle('hidden', !reviewIds.has(c.id));
